@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Demo PHP + MySQL</title>
+</head>
+<body>
+  <h2>Frontend HTML</h2>
+  <div id="result"></div>
+
+  <script>
+    fetch("../backend/api.php")
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("result").innerHTML = data.message;
+      });
+  </script>
+</body>
+</html>
